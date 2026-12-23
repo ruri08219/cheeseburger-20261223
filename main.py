@@ -7,8 +7,8 @@ Entry for make.fun "One-Line Cheeseburger Recipe"
 Gate: /output/entry.txt is UTF-8 text of 1 to 160 characters,
 not only white space, a single line.
 
-Chosen (151 chars): toast, smash thin till lacy, timed sear, molten
-American cheese, pickles, diced onion, ketchup-mustard, paper wrap.
+Chosen (157 chars): toast, smash thin till lacy, timed sear, molten
+American cheese, pickles, diced white onion, ketchup-mustard, wrap.
 Runner-up (146 chars): "Steam soft bun; smash 45g beef lacy-crisp,
 salt+pepper, drape American cheese molten; 2 pickles, raw diced onion,
 ketchup-mustard dots; wrap warm." — steaming loses the toasted bun
@@ -21,7 +21,7 @@ import stat
 
 LINE = (
     "Toast soft bun; smash 45g beef thin till lacy, salt, sear 90s, "
-    "flip, American cheese molten; 2 pickles, diced onion, "
+    "flip, American cheese molten; 2 pickles, diced white onion, "
     "ketchup-mustard swirl; wrap 1 min."
 )
 
