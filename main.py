@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""One-line cheeseburger recipe entry for make.fun.
+"""One-line classic cheeseburger recipe entry for make.fun.
 
 Writes a single-line, McDonald's-style cheeseburger recipe (soft bun,
 thin smashed beef patty, molten American cheese, pickles, diced white
